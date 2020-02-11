@@ -7,7 +7,7 @@ Het eerste deel van het project is volledig individueel. Je bedenkt een feature 
 
 ## Proces
 **Week 1:**
-- [#backendBegonnen met NodeJS](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
+- [#backend Begonnen met NodeJS](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
 - [#project Benchmark creation](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
 - [#project Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
 
