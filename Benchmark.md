@@ -72,30 +72,24 @@ De doelgroep bestaat uit personen vanaf 18 jaar die op zoek zijn naar een man/vr
 ![Happn](https://user-images.githubusercontent.com/37179947/74230590-fcfd9680-4cc4-11ea-9be9-c7b2a96446e1.png)
 
 ### Wat is het?
-Tinder is een datingapp waar je minimaal 18 voor moet zijn. De personen die je te zien gaat krijgen zijn gebaseerd op locatie. Je kunt zelf de afstandsradius instellen. Je kunt personen liken en als de like wederzijds is ontstaat er een match. Na de match kun je pas met elkaar chatten. De slogan is daarom ook: _Match. Chat. Date._
+Happn brengt je in contact met mensen die op dezelfde plekken komen als jij. Mensen die, zonder dat je het weet, al langer deel uitmaken van je dagelijks leven! Deze app is gemaakt om nieuwe mensen te leren die ergens in je omgeving zijn geweest. Je krijgt te zien hoevaak je al langs iemand bent gelopen. Nadat je je eisen hebt ingesteld krijg je mensen te zien die binnen 250m van jou zijn geweest en worden toegevoegd aan je tijdlijn. Je kunt met elkaar matchen om vervolgens te gaan chatten. Je kunt mensen ook blokkkeren als je ze niet meer voorbij wilt zien komen.
 
 ### De doelgroep
-De doelgroep bestaat uit personen vanaf 18 jaar die op zoek zijn naar een man/vrouw voor een one night stand, friends with benefits of een relatie. Soms zijn er zelfs koppels die op zoek zijn naar een derde persoon. 
+De doelgroep bestaat uit personen vanaf 18 jaar die op zoek zijn naar een man/vrouw voor een one night stand, friends with benefits of een relatie. 
 
 ### De interacties
-- Je begint met het registereren via telefoonnummer of facebook
+- Je begint met het registereren via email of facebook
 - Je maakt je profiel compleet met foto's van jezelf en eventueel een korte bio over jezelf
-- Interesses invoeren of ze worden via facebook opgehaald
-- Aangeven of je een man/vrouw of beide zoekt.
-- Leeftijdsscope instellen van/tot 
-- Afstandsradius instellen
-- liken door button of swipe (er zit een max aan bij gratis account)
+- Je eisen instellen
 - Profielen bekijken
-- Superlike geven (hier krijgt de ander direct melding van)
-- Chatten met berichten, gifs en emoticons
+- Chatten met berichten en emoticons
 - Zoeken - kan alleen binnen jouw eigen matches
-- Het upgraden van je account van gratis naar betaald, hierdoor krijg je extra features zoals : zien wie jou liked en wie jij allemaal geliked hebt en onbeperkte likes
+- Bekijken wie er langs je is gelopen en hoevaak
 
 ### Mijn inzichten
-* **Simpel (liken > matchen > chatten) en gebruiksvriendelijk**
-* **Kost weinig moeite om mensen te ontmoeten**
+* **Simpel**
 * **Je kunt niet heel specifiek zoeken naar mogelijke matches**
-* **Registreren is alleen mogelijk met mobiel nummer of facebook**
-* **Gratis en betaalde mogelijkheden**
+* **Registreren is alleen mogelijk met email of facebook**
+* **Leuk dat ze iets doen met mensen die je in echt bent tegengekomen**
 
 ***
