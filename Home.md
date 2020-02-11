@@ -9,4 +9,5 @@ Het eerste deel van het project is volledig individueel. Je bedenkt een feature 
 **Week 1:**
 - [Begonnen met NodeJS](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
 - [Benchmark creation](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
+- [Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
 
