@@ -29,11 +29,11 @@ De doelgroep bestaat uit personen vanaf 18 jaar die op zoek zijn naar een man/vr
 - Het upgraden van je account van gratis naar betaald, hierdoor krijg je extra features zoals : zien wie jou liked en wie jij allemaal geliked hebt en onbeperkte likes
 
 ### Mijn inzichten
-**- Simpel (liken > matchen > chatten) en gebruiksvriendelijk**
-**- Kost weinig moeite om mensen te ontmoeten**
-**- Je kunt niet heel specifiek zoeken naar mogelijke matches**
-**- Registreren is alleen mogelijk met mobiel nummer of facebook**
-**- Gratis en betaalde mogelijkheden**
+* **Simpel (liken > matchen > chatten) en gebruiksvriendelijk**
+* **Kost weinig moeite om mensen te ontmoeten**
+* **Je kunt niet heel specifiek zoeken naar mogelijke matches**
+* **Registreren is alleen mogelijk met mobiel nummer of facebook**
+* **Gratis en betaalde mogelijkheden**
 
 ***
 
