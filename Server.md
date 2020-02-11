@@ -8,7 +8,7 @@
 ### **Stap 1:**
 Ben begonnen met het maken van deze repository om te gebruiken in mijn text-editor Visual studio code. Binnen Visual Studio code heb ik de repository gecloned om lokaal op mijn pc te hebben. Deze map heb ik vervolgens geopend in de editor om in te werken.
 
-### ### **Stap 2:**
+### **Stap 2:**
 Npm (node package manager ) geinstalleerd om bestaande packages te kunnen installeren en te gebruiken
 Dit deed ik in de terminal met de command "npm install" hierdoor werd automatisch alles voor mij geinstalleerd via de terminal.
 
