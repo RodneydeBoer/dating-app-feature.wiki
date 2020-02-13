@@ -10,13 +10,16 @@ Ben begonnen met het maken van deze repository om te gebruiken in mijn text-edit
 
 ### **Stap 2:**
 Npm (node package manager ) geinstalleerd om bestaande packages te kunnen installeren en te gebruiken
-Dit deed ik in de terminal met de command "npm install" hierdoor werd automatisch alles voor mij geinstalleerd via de terminal.
+Dit deed ik in de terminal met de command "npm install" hierdoor werd automatisch alles voor mij geïnstalleerd via de terminal.
 
 ### **Stap 3:**
 Oefenen met scripts binnen package.json. De bedoeling was om binnen package.json scripts te schrijven en uit te voeren via node. Dit is mij gelukt
 
 ### **Stap 4:**
-De routing configureren
+De routing configureren met express, omdat express het minder foutgevoelig maakt dan handmatig je server configureren
+
+### **Stap 5:**
+Nodemon (node monitor) configureren. Nodemon controleerd constant je bestanden op wijzigingen van bestanen en herstart je server zodra er een wijziging bij één van mijn bestanden is aangebracht.
  
 
 
