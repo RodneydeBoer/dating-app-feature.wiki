@@ -10,9 +10,13 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 
 ## Proces
 **Week 1:**
-- [#backend Begonnen met NodeJS](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
-- [#project Benchmark creation](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
-- [#project Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
-- [#front-end de (basis) breakdown](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
+- [Begonnen met NodeJS](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
+- [Benchmark creation](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
+- [Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
+- [(basis) breakdown (wordt nog aangepast](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
+- [Workload (wordt nog aangepast](https://github.com/RodneydeBoer/dating-app-feature/wiki/workload)
+
+
+
 
 
