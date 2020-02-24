@@ -13,8 +13,8 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - [Begonnen met NodeJS](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
 - [Benchmark creation](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
 - [Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
-- [(basis) breakdown (wordt nog aangepast](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
-- [Workload (wordt nog aangepast](https://github.com/RodneydeBoer/dating-app-feature/wiki/workload)
+- [breakdown (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
+- [Workload (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/workload)
 
 
 
