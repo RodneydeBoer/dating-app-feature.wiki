@@ -15,6 +15,13 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - [Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
 - [breakdown (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
 - [Workload (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/workload)
+- Texteditor
+
+**Week 2:**
+- static prototype
+- Onderzoek progressive- disclosure & enhancement
+- Codeplan
+
 
 
 
