@@ -13,12 +13,12 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - [Begonnen met NodeJS](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
 - [Benchmark creation](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
 - [Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
-- [breakdown (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
+- [Breakdown (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
 - [Workload (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/workload)
 - Texteditor
 
 **Week 2:**
-- static prototype
+- Static prototype
 - Onderzoek progressive- disclosure & enhancement
 - Codeplan
 - [Wireflow](https://github.com/RodneydeBoer/dating-app-feature/wiki/wireflow)
