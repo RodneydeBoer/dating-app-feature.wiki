@@ -18,6 +18,7 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - Texteditor
 
 **Week 2:**
+- [Beginnen met templating](https://github.com/RodneydeBoer/dating-app-feature/wiki/query&templating)
 - Static prototype
 - Onderzoek progressive- disclosure & enhancement
 - Codeplan
