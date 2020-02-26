@@ -5,6 +5,7 @@
 
 ## Back-end
 * [Server opzetten](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
+* [Query en templating](https://github.com/RodneydeBoer/dating-app-feature/wiki/query&templating)
 
 ## Project
 * [Benchmark](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
