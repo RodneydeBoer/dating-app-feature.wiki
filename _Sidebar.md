@@ -10,7 +10,7 @@
 ## Project
 * [Benchmark](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
 * [Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
-* onderzoek progressive- enhancement & disclosure
-* codeplan
-* texteditor
+* [Progressive- enhancement & disclosure] (https://github.com/RodneydeBoer/dating-app-feature/wiki/Onderzoek-progressive--disclosure-&-enhancement)
+* [codeplan](https://github.com/RodneydeBoer/dating-app-feature/wiki/codeplan)
+* [texteditor](https://github.com/RodneydeBoer/dating-app-feature/wiki/texteditor)
 * [Wireflow](https://github.com/RodneydeBoer/dating-app-feature/wiki/wireflow)
