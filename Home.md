@@ -20,7 +20,7 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 **Week 2:**
 - [Beginnen met templating](https://github.com/RodneydeBoer/dating-app-feature/wiki/query&templating)
 - Static prototype
-- Onderzoek progressive- disclosure & enhancement
+- [Onderzoek progressive- enhancement & disclosure](https://github.com/RodneydeBoer/dating-app-feature/wiki/Onderzoek-progressive--disclosure-&-enhancement)
 - Codeplan
 - [Wireflow](https://github.com/RodneydeBoer/dating-app-feature/wiki/wireflow)
 
