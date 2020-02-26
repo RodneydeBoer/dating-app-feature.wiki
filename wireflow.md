@@ -2,6 +2,8 @@
 * Groene pijl = happy flow
 * Rode pijl = error
 
+De tablet en desktop versie zal volgen
+
 
 
 ## Het inloggen
