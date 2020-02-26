@@ -1,6 +1,8 @@
 # De flow van mijn project
-Groene pijl = happy flow
-Rode pijl = error
+* Groene pijl = happy flow
+* Rode pijl = error
+
+
 
 ## Het inloggen
 ![inlog-flow](https://user-images.githubusercontent.com/37179947/75355250-7e9d1900-58ae-11ea-949d-9ad7149a1762.png)
