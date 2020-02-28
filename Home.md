@@ -25,8 +25,8 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - [Wireflow](https://github.com/RodneydeBoer/dating-app-feature/wiki/wireflow)
 
 **Week 3:**
-- [Linters](https://github.com/RodneydeBoer/dating-app-feature/wiki/linters)
-- [Codestandaarden](https://github.com/RodneydeBoer/dating-app-feature/wiki/codestandaarden)
+- [Linters]
+- [Codestandaarden]
 
 
 
