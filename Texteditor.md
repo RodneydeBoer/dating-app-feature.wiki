@@ -10,5 +10,4 @@ Ik ga de code schrijven in VS code, omdat het hier erg prettig werkt met de Gith
 - JS/CSS/HTML formatter: 
 - NodeJS snippets
 
-## Wat gaat mijn linter doen?
 
