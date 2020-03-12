@@ -14,7 +14,7 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - [Benchmark creation](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
 - [Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
 - [Breakdown (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
-- [Workload (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/workload)
+- [Workload](https://github.com/RodneydeBoer/dating-app-feature/wiki/workload)
 - [Texteditor](https://github.com/RodneydeBoer/dating-app-feature/wiki/texteditor)
 
 **Week 2:**
