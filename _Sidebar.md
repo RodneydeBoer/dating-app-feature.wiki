@@ -17,6 +17,7 @@
 * [Codeplan](https://github.com/RodneydeBoer/dating-app-feature/wiki/codeplan)
 * [Texteditor](https://github.com/RodneydeBoer/dating-app-feature/wiki/texteditor)
 * [Wireflow](https://github.com/RodneydeBoer/dating-app-feature/wiki/wireflow)
+* [Sitemap](https://github.com/RodneydeBoer/dating-app-feature/wiki/Sitemap)
 * [Linters]
 * [Codestandaarden]
 
