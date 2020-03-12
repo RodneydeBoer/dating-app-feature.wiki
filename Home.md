@@ -24,10 +24,14 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - Codeplan
 - [Wireflow](https://github.com/RodneydeBoer/dating-app-feature/wiki/wireflow)
 - Sitemap
+- Routing
 
 **Week 3:**
 - [Linters]
 - [Codestandaarden]
+
+**Week 4:**
+- [Database]
 
 
 
