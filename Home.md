@@ -13,17 +13,16 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - [Begonnen met NodeJS](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
 - [Benchmark creation](https://github.com/RodneydeBoer/dating-app-feature/wiki/Benchmark)
 - [Styleguide](https://github.com/RodneydeBoer/dating-app-feature/wiki/StyleGuide)
-- [Breakdown (wordt nog aangepast)](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
 - [Workload](https://github.com/RodneydeBoer/dating-app-feature/wiki/workload)
 - [Texteditor](https://github.com/RodneydeBoer/dating-app-feature/wiki/texteditor)
 
 **Week 2:**
 - [Beginnen met templating](https://github.com/RodneydeBoer/dating-app-feature/wiki/query&templating)
-- [Static prototype](https://github.com/RodneydeBoer/dating-app-feature/wiki/Static-prototype)
+- [Feedback static prototype](https://github.com/RodneydeBoer/dating-app-feature/wiki/Static-prototype)
 - [Onderzoek progressive- enhancement & disclosure](https://github.com/RodneydeBoer/dating-app-feature/wiki/Onderzoek-progressive--disclosure-&-enhancement)
 - Codeplan
 - [Wireflow](https://github.com/RodneydeBoer/dating-app-feature/wiki/wireflow)
-- Sitemap
+- [Sitemap](https://github.com/RodneydeBoer/dating-app-feature/wiki/Sitemap)
 - Routing
 
 **Week 3:**
