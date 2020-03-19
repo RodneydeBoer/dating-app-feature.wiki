@@ -27,7 +27,7 @@ Wanneer ik mij ga aanmelden bij een dating-app, wil ik snel en gemakkelijk kunne
 - [Packages](https://github.com/RodneydeBoer/dating-app-feature/wiki/Packages)
 
 **Week 3:**
-- [Linters]
+- [Linters](https://github.com/RodneydeBoer/dating-app-feature/wiki/Linters)
 - [Codestandaarden]
 
 **Week 4:**
