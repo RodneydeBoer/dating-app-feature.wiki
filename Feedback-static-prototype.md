@@ -1,0 +1,2 @@
+## Feedback ontvangen van : Folkert
+Probeer goed te kijken naar de validatie van je input. Er zijn diverse packages die dit live voor je kunnen doen. Het is handig om de input al gevalideerd te hebben, voordat je het naar je database wilt sturen, omdat het nu in 1x goed opgeslagen zal worden. Je app is simpel maar duidelijk, dus hou het ook zo. Je basis staat nu al en lijkt bijna al wel klaar. Kijk toch nog even naar input validation
