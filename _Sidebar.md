@@ -3,6 +3,7 @@
 * [Workload](https://github.com/RodneydeBoer/dating-app-feature/wiki/Workload)
 * [Feedback prototype](https://github.com/RodneydeBoer/dating-app-feature/wiki/Feedback-static-prototype)
 * [Progressive enhancement](https://github.com/RodneydeBoer/dating-app-feature/wiki/Onderzoek-progressive--disclosure-&-enhancement)
+* [Scoping, hoisting, context en closure](https://github.com/RodneydeBoer/dating-app-feature/wiki/Scoping,-hoisting,-context-en-closure)
 
 ## Back-end
 * [Server opzetten](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
