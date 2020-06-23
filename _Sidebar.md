@@ -2,7 +2,7 @@
 * [Breakdown](https://github.com/RodneydeBoer/dating-app-feature/wiki/Breakdown---html,-css-&-javascript)
 * [Workload](https://github.com/RodneydeBoer/dating-app-feature/wiki/Workload)
 * [Feedback prototype](https://github.com/RodneydeBoer/dating-app-feature/wiki/Feedback-static-prototype)
-* [Progressive- enhancement & disclosure](https://github.com/RodneydeBoer/dating-app-feature/wiki/Onderzoek-progressive--disclosure-&-enhancement)
+* [Progressive enhancement](https://github.com/RodneydeBoer/dating-app-feature/wiki/Onderzoek-progressive--disclosure-&-enhancement)
 
 ## Back-end
 * [Server opzetten](https://github.com/RodneydeBoer/dating-app-feature/wiki/Server)
