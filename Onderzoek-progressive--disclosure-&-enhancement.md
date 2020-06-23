@@ -5,9 +5,3 @@ Bij progressive enhancement wordt van een website of webapplicatie eerst een bas
 
 ### Hoe ga ik het toepassen?
 
-***
-
-## Wat is progressive disclosure?
-Progressive disclosure is an interaction design technique often used in human computer interaction to help maintain the focus of a user's attention by reducing clutter, confusion, and cognitive workload. This improves usability by presenting only the minimum data required for the task at hand.
-
-### Hoe ga ik dit toepassen?
